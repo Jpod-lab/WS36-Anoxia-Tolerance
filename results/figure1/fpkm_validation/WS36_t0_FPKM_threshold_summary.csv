@@ -1,0 +1,7 @@
+"metric","value"
+"genes_after_total_count_filter",26060
+"normoxic_samples",4
+"mean_of_gene_mean_FPKM",31.7541162590718
+"SD_of_gene_mean_FPKM",319.441268838981
+"threshold_mean_plus_half_SD",191.474750678562
+"selected_genes",372

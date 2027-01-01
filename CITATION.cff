@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these scripts or derived data, please cite this repository and the associated manuscript."
+title: "WS36 Anoxia Tolerance: Reproducible R Analysis"
+type: software
+authors:
+  - family-names: Clouser
+    given-names: Patrick
+  - family-names: Riggs
+    given-names: Claire L.
+  - family-names: Romney
+    given-names: Amie L. T.
+  - family-names: Podrabsky
+    given-names: Jason E.
+repository-code: "https://github.com/Jpod-lab/WS36-Anoxia-Tolerance"
+abstract: "Reproducible R scripts, archived analytical inputs, and validation outputs associated with the WS36 anoxia transcriptomics manuscript."
+keywords:
+  - transcriptomics
+  - anoxia tolerance
+  - Austrofundulus limnaeus
+  - RNA-seq
+  - reproducibility
+  - differential expression
+  - functional enrichment

@@ -1,0 +1,305 @@
+"concept","matched","row_key","Description","Cluster","database","Category","p.adjust"
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0006986","response to unfolded protein","4hA","GO","BP",1.22607301637249e-05
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0042026","protein refolding","4hA","GO","BP",2.24502833463944e-05
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0006457","protein folding","4hA","GO","BP",0.00124704409172406
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0051085","chaperone cofactor-dependent protein refolding","4hA","GO","BP",0.00419129733934639
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0061077","chaperone-mediated protein folding","4hA","GO","BP",0.00430934186297468
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0051084","'de novo' post-translational protein folding","4hA","GO","BP",0.00576885749646961
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0006458","'de novo' protein folding","4hA","GO","BP",0.00734595800827821
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","4hA","GO","BP",0.0143487898775102
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0061684","chaperone-mediated autophagy","4hA","GO","BP",0.0286580617525024
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0034620","cellular response to unfolded protein","4hA","GO","BP",0.0346852274822971
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0051082","unfolded protein binding","4hA","GO","MF",0.000228290333175578
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0044183","protein folding chaperone","4hA","GO","MF",0.00963106800724127
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0140662","ATP-dependent protein folding chaperone","4hA","GO","MF",0.00992773448245285
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|4hA|GO:0051087","protein-folding chaperone binding","4hA","GO","MF",0.0296493769979182
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0006986","response to unfolded protein","24hA","GO","BP",5.14732992121958e-05
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0042026","protein refolding","24hA","GO","BP",0.00323371061470446
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","24hA","GO","BP",0.0127722298452983
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:1903894","regulation of IRE1-mediated unfolded protein response","24hA","GO","BP",0.0305464379993225
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0034976","response to endoplasmic reticulum stress","24hA","GO","BP",0.0390877613761903
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0034620","cellular response to unfolded protein","24hA","GO","BP",0.0418636829717587
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0006457","protein folding","24hA","GO","BP",0.0432447846717897
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0140662","ATP-dependent protein folding chaperone","24hA","GO","MF",0.0231594874542893
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|24hA|GO:0051082","unfolded protein binding","24hA","GO","MF",0.0446601289673783
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0006986","response to unfolded protein","2hR","GO","BP",2.06907261575385e-07
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0006457","protein folding","2hR","GO","BP",2.06907261575385e-07
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0042026","protein refolding","2hR","GO","BP",9.47305738709306e-06
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0034620","cellular response to unfolded protein","2hR","GO","BP",0.00239982415065918
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0061077","chaperone-mediated protein folding","2hR","GO","BP",0.00245033534344214
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:1900101","regulation of endoplasmic reticulum unfolded protein response","2hR","GO","BP",0.00336427101268567
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:1900102","negative regulation of endoplasmic reticulum unfolded protein response","2hR","GO","BP",0.00343194247911291
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0006458","'de novo' protein folding","2hR","GO","BP",0.00415050484228999
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0051085","chaperone cofactor-dependent protein refolding","2hR","GO","BP",0.00436427188423036
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:1903894","regulation of IRE1-mediated unfolded protein response","2hR","GO","BP",0.00496212050533948
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0030968","endoplasmic reticulum unfolded protein response","2hR","GO","BP",0.00649367358541267
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0051084","'de novo' post-translational protein folding","2hR","GO","BP",0.0109624705993107
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0036498","IRE1-mediated unfolded protein response","2hR","GO","BP",0.0123129484858824
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0034976","response to endoplasmic reticulum stress","2hR","GO","BP",0.0278849535124958
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","2hR","GO","BP",0.0400227968135186
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0051082","unfolded protein binding","2hR","GO","MF",9.82299367762401e-06
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0140662","ATP-dependent protein folding chaperone","2hR","GO","MF",3.10317953623739e-05
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0051087","protein-folding chaperone binding","2hR","GO","MF",0.000331512488391719
+"Unfolded protein response / ER stress",TRUE,"Upregulated|GO|2hR|GO:0044183","protein folding chaperone","2hR","GO","MF",0.000331512488391719
+"Protein processing in endoplasmic reticulum",TRUE,"Upregulated|KEGG|4hA|hsa04141","Protein processing in endoplasmic reticulum","4hA","KEGG","KEGG",0.000226457846544512
+"Protein processing in endoplasmic reticulum",TRUE,"Upregulated|KEGG|24hA|hsa04141","Protein processing in endoplasmic reticulum","24hA","KEGG","KEGG",0.00575572898660488
+"Protein processing in endoplasmic reticulum",TRUE,"Upregulated|KEGG|2hR|hsa04141","Protein processing in endoplasmic reticulum","2hR","KEGG","KEGG",0.000217917187798587
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|4hA|GO:0140467","integrated stress response signaling","4hA","GO","BP",0.00139286708332174
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|4hA|GO:0051084","'de novo' post-translational protein folding","4hA","GO","BP",0.00576885749646961
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|24hA|GO:0140467","integrated stress response signaling","24hA","GO","BP",0.000448862885427271
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|24hA|GO:0004694","eukaryotic translation initiation factor 2alpha kinase activity","24hA","GO","MF",0.01019266953849
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|2hR|GO:0140467","integrated stress response signaling","2hR","GO","BP",1.13907790967091e-06
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|2hR|GO:0051084","'de novo' post-translational protein folding","2hR","GO","BP",0.0109624705993107
+"Integrated stress response / translation control",TRUE,"Upregulated|GO|2hR|GO:0004694","eukaryotic translation initiation factor 2alpha kinase activity","2hR","GO","MF",0.011206402540598
+"Phosphatase activity",TRUE,"Upregulated|GO|4hA|GO:0016791","phosphatase activity","4hA","GO","MF",0.0255254726479867
+"Phosphatase activity",TRUE,"Upregulated|GO|24hA|GO:0035970","peptidyl-threonine dephosphorylation","24hA","GO","BP",0.0244741934782705
+"Phosphatase activity",TRUE,"Upregulated|GO|2hR|GO:0016791","phosphatase activity","2hR","GO","MF",0.0141254751483914
+"Insulin secretion",TRUE,"Upregulated|GO|4hA|GO:0030073","insulin secretion","4hA","GO","BP",0.0026061916282793
+"Insulin secretion",TRUE,"Upregulated|GO|4hA|GO:0050796","regulation of insulin secretion","4hA","GO","BP",0.0041416902222999
+"Insulin secretion",TRUE,"Upregulated|GO|4hA|GO:0032024","positive regulation of insulin secretion","4hA","GO","BP",0.00512469488151609
+"Insulin secretion",TRUE,"Upregulated|GO|4hA|GO:0061178","regulation of insulin secretion involved in cellular response to glucose stimulus","4hA","GO","BP",0.048290824632282
+"Insulin secretion",TRUE,"Upregulated|GO|24hA|GO:0050796","regulation of insulin secretion","24hA","GO","BP",0.00653379811302331
+"Insulin secretion",TRUE,"Upregulated|GO|24hA|GO:0030073","insulin secretion","24hA","GO","BP",0.00742867900452385
+"Insulin secretion",TRUE,"Upregulated|GO|24hA|GO:0032024","positive regulation of insulin secretion","24hA","GO","BP",0.0251847050685552
+"Insulin secretion",TRUE,"Upregulated|GO|2hR|GO:0050796","regulation of insulin secretion","2hR","GO","BP",0.00127051356035694
+"Insulin secretion",TRUE,"Upregulated|GO|2hR|GO:0030073","insulin secretion","2hR","GO","BP",0.00167052020742939
+"Insulin secretion",TRUE,"Upregulated|GO|2hR|GO:0046676","negative regulation of insulin secretion","2hR","GO","BP",0.00436427188423036
+"Insulin secretion",TRUE,"Upregulated|GO|2hR|GO:0061178","regulation of insulin secretion involved in cellular response to glucose stimulus","2hR","GO","BP",0.00482873095048543
+"Insulin secretion",TRUE,"Upregulated|GO|2hR|GO:0035773","insulin secretion involved in cellular response to glucose stimulus","2hR","GO","BP",0.00911204443872666
+"Cellular response to hypoxia",TRUE,"Upregulated|GO|4hA|GO:0071456","cellular response to hypoxia","4hA","GO","BP",0.0212166727214377
+"Cellular response to hypoxia",TRUE,"Upregulated|GO|24hA|GO:0001666","response to hypoxia","24hA","GO","BP",0.000126813122537591
+"Cellular response to hypoxia",TRUE,"Upregulated|GO|24hA|GO:0071456","cellular response to hypoxia","24hA","GO","BP",0.0016944839372292
+"Cellular response to hypoxia",TRUE,"Upregulated|GO|2hR|GO:0001666","response to hypoxia","2hR","GO","BP",0.000524051775872569
+"Cellular response to hypoxia",TRUE,"Upregulated|GO|2hR|GO:0071456","cellular response to hypoxia","2hR","GO","BP",0.00462242296019226
+"FoxO signaling",TRUE,"Upregulated|KEGG|24hA|hsa04068","FoxO signaling pathway","24hA","KEGG","KEGG",0.00139007682995161
+"TNF signaling",TRUE,"Upregulated|KEGG|24hA|hsa04668","TNF signaling pathway","24hA","KEGG","KEGG",0.000674031819014439
+"TNF signaling",TRUE,"Upregulated|KEGG|2hR|hsa04668","TNF signaling pathway","2hR","KEGG","KEGG",0.00406761183667349
+"HIF-1 signaling",TRUE,"Upregulated|KEGG|24hA|hsa04066","HIF-1 signaling pathway","24hA","KEGG","KEGG",0.0255816562465046
+"Glycogen binding",TRUE,"Upregulated|GO|4hA|GO:2001069","glycogen binding","4hA","GO","MF",0.0303624659751618
+"Glycogen binding",TRUE,"Upregulated|GO|24hA|GO:2001069","glycogen binding","24hA","GO","MF",0.01019266953849
+"Glycogen binding",TRUE,"Upregulated|GO|2hR|GO:2001069","glycogen binding","2hR","GO","MF",0.00963130026494953
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|4hA|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","4hA","GO","BP",0.0143487898775102
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|4hA|GO:0097193","intrinsic apoptotic signaling pathway","4hA","GO","BP",0.0340716195834488
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|4hA|GO:0070228","regulation of lymphocyte apoptotic process","4hA","GO","BP",0.0494857810501324
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:0097191","extrinsic apoptotic signaling pathway","24hA","GO","BP",0.00433466495222472
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:0097193","intrinsic apoptotic signaling pathway","24hA","GO","BP",0.00931166913820658
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:0008625","extrinsic apoptotic signaling pathway via death domain receptors","24hA","GO","BP",0.00982876130948489
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","24hA","GO","BP",0.0127722298452983
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:1902043","positive regulation of extrinsic apoptotic signaling pathway via death domain receptors","24hA","GO","BP",0.0192546791312061
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:2001235","positive regulation of apoptotic signaling pathway","24hA","GO","BP",0.0195228529984564
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:1902337","regulation of apoptotic process involved in morphogenesis","24hA","GO","BP",0.0244741934782705
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:1904748","regulation of apoptotic process involved in development","24hA","GO","BP",0.0279408204019433
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hA|GO:2001238","positive regulation of extrinsic apoptotic signaling pathway","24hA","GO","BP",0.0305464379993225
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0008625","extrinsic apoptotic signaling pathway via death domain receptors","2hR","GO","BP",0.00309560623265974
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0097193","intrinsic apoptotic signaling pathway","2hR","GO","BP",0.00468971228509489
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0051402","neuron apoptotic process","2hR","GO","BP",0.00819498621597047
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0097191","extrinsic apoptotic signaling pathway","2hR","GO","BP",0.0100304085013635
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:1902043","positive regulation of extrinsic apoptotic signaling pathway via death domain receptors","2hR","GO","BP",0.0202032898712071
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:2001235","positive regulation of apoptotic signaling pathway","2hR","GO","BP",0.0230634526525408
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0060561","apoptotic process involved in morphogenesis","2hR","GO","BP",0.0240250960764782
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:2001238","positive regulation of extrinsic apoptotic signaling pathway","2hR","GO","BP",0.0392839886791356
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|2hR|GO:0070059","intrinsic apoptotic signaling pathway in response to endoplasmic reticulum stress","2hR","GO","BP",0.0400227968135186
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hR|GO:2000427","positive regulation of apoptotic cell clearance","24hR","GO","BP",0.0377046877466553
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hR|GO:2000425","regulation of apoptotic cell clearance","24hR","GO","BP",0.0377046877466553
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|GO|24hR|GO:0043277","apoptotic cell clearance","24hR","GO","BP",0.0495579773526049
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|KEGG|24hA|hsa04210","Apoptosis","24hA","KEGG","KEGG",0.00140060402658435
+"Apoptosis / anti-apoptotic signaling",TRUE,"Upregulated|KEGG|2hR|hsa04210","Apoptosis","2hR","KEGG","KEGG",0.0190212623100158
+"Hormone-mediated signaling",TRUE,"Upregulated|GO|24hA|GO:0009755","hormone-mediated signaling pathway","24hA","GO","BP",2.13656813729032e-05
+"Hormone-mediated signaling",TRUE,"Upregulated|GO|2hR|GO:0009755","hormone-mediated signaling pathway","2hR","GO","BP",0.000153032040987822
+"Circadian rhythm",TRUE,"Upregulated|GO|4hA|GO:0042752","regulation of circadian rhythm","4hA","GO","BP",0.0346852274822971
+"Circadian rhythm",TRUE,"Upregulated|GO|24hA|GO:0032922","circadian regulation of gene expression","24hA","GO","BP",0.00158055245167382
+"Circadian rhythm",TRUE,"Upregulated|GO|24hA|GO:0042752","regulation of circadian rhythm","24hA","GO","BP",0.0176214913270129
+"Circadian rhythm",TRUE,"Upregulated|GO|24hA|GO:0007623","circadian rhythm","24hA","GO","BP",0.0226500329531455
+"Circadian rhythm",TRUE,"Upregulated|GO|2hR|GO:0032922","circadian regulation of gene expression","2hR","GO","BP",0.000469966815686392
+"Circadian rhythm",TRUE,"Upregulated|GO|2hR|GO:0042752","regulation of circadian rhythm","2hR","GO","BP",0.000800486119079442
+"Circadian rhythm",TRUE,"Upregulated|GO|2hR|GO:0007623","circadian rhythm","2hR","GO","BP",0.00224302409668908
+"Circadian rhythm",TRUE,"Upregulated|GO|2hR|GO:0048512","circadian behavior","2hR","GO","BP",0.0271355880636615
+"Circadian rhythm",TRUE,"Upregulated|GO|24hR|GO:0048512","circadian behavior","24hR","GO","BP",0.0486455800842042
+"Circadian rhythm",TRUE,"Upregulated|KEGG|24hA|hsa04710","Circadian rhythm","24hA","KEGG","KEGG",0.0107881596061583
+"Circadian rhythm",TRUE,"Upregulated|KEGG|2hR|hsa04710","Circadian rhythm","2hR","KEGG","KEGG",0.00438858514037555
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140996","histone H3 kinase activity","24hA","GO","MF",0.00907411375717239
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0035173","histone kinase activity","24hA","GO","MF",0.00908747947513929
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0035403","histone H3T6 kinase activity","24hA","GO","MF",0.0098088054723369
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0141003","histone H2AX kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0035175","histone H3S10 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0035979","histone H2AXS139 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0044022","histone H3S28 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0044023","histone H4S1 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0044024","histone H2AS1 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0044025","histone H2BS14 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0072354","histone H3T3 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0072371","histone H2AS121 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140823","histone H2BS36 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140855","histone H3S57 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140995","histone H2A kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140997","histone H4 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140998","histone H2B kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:1990244","histone H2AT120 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0140857","histone H3T45 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|24hA|GO:0035402","histone H3T11 kinase activity","24hA","GO","MF",0.01019266953849
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140996","histone H3 kinase activity","2hR","GO","MF",0.00345963518288757
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0035403","histone H3T6 kinase activity","2hR","GO","MF",0.00345963518288757
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0035173","histone kinase activity","2hR","GO","MF",0.00345963518288757
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0141003","histone H2AX kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0035175","histone H3S10 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0035979","histone H2AXS139 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0044022","histone H3S28 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0044023","histone H4S1 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0044024","histone H2AS1 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0044025","histone H2BS14 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0072354","histone H3T3 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0072371","histone H2AS121 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140823","histone H2BS36 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140855","histone H3S57 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140995","histone H2A kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140997","histone H4 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140998","histone H2B kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:1990244","histone H2AT120 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0140857","histone H3T45 kinase activity","2hR","GO","MF",0.00482231833016958
+"Histone kinase-related pathways",TRUE,"Upregulated|GO|2hR|GO:0035402","histone H3T11 kinase activity","2hR","GO","MF",0.00482231833016958
+"IL-17 signaling",TRUE,"Upregulated|KEGG|2hR|hsa04657","IL-17 signaling pathway","2hR","KEGG","KEGG",0.00761816285003085
+"JNK pathway regulation",TRUE,"Upregulated|GO|24hA|GO:0046328","regulation of JNK cascade","24hA","GO","BP",0.00158055245167382
+"JNK pathway regulation",TRUE,"Upregulated|GO|24hA|GO:0046330","positive regulation of JNK cascade","24hA","GO","BP",0.0390877613761903
+"JNK pathway regulation",TRUE,"Upregulated|GO|24hA|GO:0046329","negative regulation of JNK cascade","24hA","GO","BP",0.0390877613761903
+"JNK pathway regulation",TRUE,"Upregulated|GO|2hR|GO:0046328","regulation of JNK cascade","2hR","GO","BP",4.30501188802095e-05
+"JNK pathway regulation",TRUE,"Upregulated|GO|2hR|GO:0046330","positive regulation of JNK cascade","2hR","GO","BP",0.000710017758662301
+"JNK pathway regulation",TRUE,"Upregulated|GO|2hR|GO:0046329","negative regulation of JNK cascade","2hR","GO","BP",0.00239982415065918
+"PML body",TRUE,"Upregulated|GO|2hR|GO:0016605","PML body","2hR","GO","CC",0.0131205342367477
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0045834","positive regulation of lipid metabolic process","4hA","GO","BP",0.00150103621187419
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0019216","regulation of lipid metabolic process","4hA","GO","BP",0.00233155114948131
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0070873","regulation of glycogen metabolic process","4hA","GO","BP",0.00419129733934639
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0005977","glycogen metabolic process","4hA","GO","BP",0.00423986084518746
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0044042","glucan metabolic process","4hA","GO","BP",0.00423986084518746
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0032881","regulation of polysaccharide metabolic process","4hA","GO","BP",0.0046408305687168
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006112","energy reserve metabolic process","4hA","GO","BP",0.00576226292527932
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0005976","polysaccharide metabolic process","4hA","GO","BP",0.00896157678759272
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006665","sphingolipid metabolic process","4hA","GO","BP",0.0103694929321993
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:1905038","regulation of membrane lipid metabolic process","4hA","GO","BP",0.0107202110201129
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006109","regulation of carbohydrate metabolic process","4hA","GO","BP",0.0107202110201129
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0062012","regulation of small molecule metabolic process","4hA","GO","BP",0.0111908316948506
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006641","triglyceride metabolic process","4hA","GO","BP",0.0115022844227216
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0062014","negative regulation of small molecule metabolic process","4hA","GO","BP",0.0123162096227637
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0010563","negative regulation of phosphorus metabolic process","4hA","GO","BP",0.0138160324982845
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0045936","negative regulation of phosphate metabolic process","4hA","GO","BP",0.0138160324982845
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0010565","regulation of cellular ketone metabolic process","4hA","GO","BP",0.015350502394208
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0034250","positive regulation of amide metabolic process","4hA","GO","BP",0.0216015988992779
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006639","acylglycerol metabolic process","4hA","GO","BP",0.0224973778287863
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006638","neutral lipid metabolic process","4hA","GO","BP",0.0224973778287863
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006643","membrane lipid metabolic process","4hA","GO","BP",0.0225098542038379
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0019217","regulation of fatty acid metabolic process","4hA","GO","BP",0.0315976440878152
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0045833","negative regulation of lipid metabolic process","4hA","GO","BP",0.0424683914927963
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006766","vitamin metabolic process","4hA","GO","BP",0.0439395467548185
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|4hA|GO:0006672","ceramide metabolic process","4hA","GO","BP",0.0468333351081855
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0062012","regulation of small molecule metabolic process","24hA","GO","BP",4.79341003970836e-05
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006109","regulation of carbohydrate metabolic process","24hA","GO","BP",7.99591529810863e-05
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0019216","regulation of lipid metabolic process","24hA","GO","BP",0.000761913182869463
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0070873","regulation of glycogen metabolic process","24hA","GO","BP",0.000933311494025072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006006","glucose metabolic process","24hA","GO","BP",0.00158055245167382
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0032881","regulation of polysaccharide metabolic process","24hA","GO","BP",0.00186113443363368
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0005977","glycogen metabolic process","24hA","GO","BP",0.00186113443363368
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0044042","glucan metabolic process","24hA","GO","BP",0.00217640017222134
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0045834","positive regulation of lipid metabolic process","24hA","GO","BP",0.00250977946226528
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0010563","negative regulation of phosphorus metabolic process","24hA","GO","BP",0.00323371061470446
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0045936","negative regulation of phosphate metabolic process","24hA","GO","BP",0.00323371061470446
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006112","energy reserve metabolic process","24hA","GO","BP",0.00409300148368665
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0005996","monosaccharide metabolic process","24hA","GO","BP",0.00445158848900557
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0010906","regulation of glucose metabolic process","24hA","GO","BP",0.0045478531424055
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0062014","negative regulation of small molecule metabolic process","24hA","GO","BP",0.00471913533210632
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0019318","hexose metabolic process","24hA","GO","BP",0.00543198945898452
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0010565","regulation of cellular ketone metabolic process","24hA","GO","BP",0.00737318914671349
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0005976","polysaccharide metabolic process","24hA","GO","BP",0.00752968699408208
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0046209","nitric oxide metabolic process","24hA","GO","BP",0.00982876130948489
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:2001057","reactive nitrogen species metabolic process","24hA","GO","BP",0.0106075800346597
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0008202","steroid metabolic process","24hA","GO","BP",0.0162990192964077
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0046849","bone remodeling","24hA","GO","BP",0.0224891795105202
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006641","triglyceride metabolic process","24hA","GO","BP",0.0272034374758745
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:1903312","negative regulation of mRNA metabolic process","24hA","GO","BP",0.0279408204019433
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006639","acylglycerol metabolic process","24hA","GO","BP",0.0296696585861787
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0006638","neutral lipid metabolic process","24hA","GO","BP",0.0300348958345519
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0080164","regulation of nitric oxide metabolic process","24hA","GO","BP",0.030384410175149
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0042180","cellular ketone metabolic process","24hA","GO","BP",0.0304770310965419
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0062013","positive regulation of small molecule metabolic process","24hA","GO","BP",0.0305417022088196
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0090209","negative regulation of triglyceride metabolic process","24hA","GO","BP",0.0305464379993225
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hA|GO:0046850","regulation of bone remodeling","24hA","GO","BP",0.0341882250848813
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0006109","regulation of carbohydrate metabolic process","2hR","GO","BP",0.00043830838329162
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0019216","regulation of lipid metabolic process","2hR","GO","BP",0.000469966815686392
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0062012","regulation of small molecule metabolic process","2hR","GO","BP",0.000469966815686392
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0005977","glycogen metabolic process","2hR","GO","BP",0.00212349563198022
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0044042","glucan metabolic process","2hR","GO","BP",0.00239982415065918
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0045834","positive regulation of lipid metabolic process","2hR","GO","BP",0.00267862616709612
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0006006","glucose metabolic process","2hR","GO","BP",0.00378589255272789
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0070873","regulation of glycogen metabolic process","2hR","GO","BP",0.00408217595607064
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0006112","energy reserve metabolic process","2hR","GO","BP",0.00415050484228999
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0005996","monosaccharide metabolic process","2hR","GO","BP",0.00462242296019226
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0019318","hexose metabolic process","2hR","GO","BP",0.00525924436917532
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0010565","regulation of cellular ketone metabolic process","2hR","GO","BP",0.00700497920077443
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0032881","regulation of polysaccharide metabolic process","2hR","GO","BP",0.00707787655706087
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0005976","polysaccharide metabolic process","2hR","GO","BP",0.00712268147373225
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0010906","regulation of glucose metabolic process","2hR","GO","BP",0.0136174930131731
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0010563","negative regulation of phosphorus metabolic process","2hR","GO","BP",0.0171129766304754
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0045936","negative regulation of phosphate metabolic process","2hR","GO","BP",0.0171129766304754
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0045912","negative regulation of carbohydrate metabolic process","2hR","GO","BP",0.0206314550210486
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0046209","nitric oxide metabolic process","2hR","GO","BP",0.0300616733845358
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0046337","phosphatidylethanolamine metabolic process","2hR","GO","BP",0.0313612708713274
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:2001057","reactive nitrogen species metabolic process","2hR","GO","BP",0.0322993768655052
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0006641","triglyceride metabolic process","2hR","GO","BP",0.0337755666856849
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:1903312","negative regulation of mRNA metabolic process","2hR","GO","BP",0.0346632897171998
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0062014","negative regulation of small molecule metabolic process","2hR","GO","BP",0.0370876342829153
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0062013","positive regulation of small molecule metabolic process","2hR","GO","BP",0.0394719980683854
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0032956","regulation of actin cytoskeleton organization","2hR","GO","BP",0.0394719980683854
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0042180","cellular ketone metabolic process","2hR","GO","BP",0.0394719980683854
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|2hR|GO:0019217","regulation of fatty acid metabolic process","2hR","GO","BP",0.0451094381047127
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:1902221","erythrose 4-phosphate/phosphoenolpyruvate family amino acid metabolic process","24hR","GO","BP",0.0053416039461951
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0009072","aromatic amino acid metabolic process","24hR","GO","BP",0.00567126555558447
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006576","biogenic amine metabolic process","24hR","GO","BP",0.0163546882212162
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0009308","amine metabolic process","24hR","GO","BP",0.0175707939458657
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0170033","L-amino acid metabolic process","24hR","GO","BP",0.0328060279669233
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0170039","proteinogenic amino acid metabolic process","24hR","GO","BP",0.0328060279669233
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:1901605","alpha-amino acid metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006568","tryptophan metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0060312","regulation of blood vessel remodeling","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0070189","kynurenine metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0010713","negative regulation of collagen metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006586","indolalkylamine metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006520","amino acid metabolic process","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0016322","neuron remodeling","24hR","GO","BP",0.0357577050936072
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006595","polyamine metabolic process","24hR","GO","BP",0.0377046877466553
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0006570","tyrosine metabolic process","24hR","GO","BP",0.0377046877466553
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0042430","indole-containing compound metabolic process","24hR","GO","BP",0.0389500951052075
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0042537","benzene-containing compound metabolic process","24hR","GO","BP",0.0398719255117809
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:1903019","negative regulation of glycoprotein metabolic process","24hR","GO","BP",0.0403064170464476
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0034104","negative regulation of tissue remodeling","24hR","GO","BP",0.0406020381693628
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0008209","androgen metabolic process","24hR","GO","BP",0.0438251220197407
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0008207","C21-steroid hormone metabolic process","24hR","GO","BP",0.0448243398686737
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0030866","cortical actin cytoskeleton organization","24hR","GO","BP",0.0448243398686737
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0010712","regulation of collagen metabolic process","24hR","GO","BP",0.0476863816533531
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0001974","blood vessel remodeling","24hR","GO","BP",0.0486455800842042
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0019674","NAD metabolic process","24hR","GO","BP",0.0486455800842042
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0008206","bile acid metabolic process","24hR","GO","BP",0.0486455800842042
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|GO|24hR|GO:0090207","regulation of triglyceride metabolic process","24hR","GO","BP",0.0486455800842042
+"Metabolism and cellular remodeling after 24h recovery",TRUE,"Upregulated|KEGG|24hA|hsa04979","Cholesterol metabolism","24hA","KEGG","KEGG",0.0377451236235211
+"Oxidative phosphorylation",TRUE,"Downregulated|KEGG|24hA|hsa00190","Oxidative phosphorylation","24hA","KEGG","KEGG",0.0154308192420096
+"Double-strand break",TRUE,"Downregulated|GO|2hR|GO:0035861","site of double-strand break","2hR","GO","CC",0.00425672574868091
+"Integrator complex",TRUE,"Downregulated|GO|2hR|GO:0032039","integrator complex","2hR","GO","CC",0.0379775409544847
+"MAPK signaling",TRUE,"Upregulated|KEGG|4hA|hsa04010","MAPK signaling pathway","4hA","KEGG","KEGG",0.0210608885223399
+"MAPK signaling",TRUE,"Upregulated|KEGG|24hA|hsa04010","MAPK signaling pathway","24hA","KEGG","KEGG",0.000294823831867915
+"MAPK signaling",TRUE,"Upregulated|KEGG|2hR|hsa04010","MAPK signaling pathway","2hR","KEGG","KEGG",7.45785729019431e-05
+"AMPK signaling",TRUE,"Upregulated|KEGG|4hA|hsa04152","AMPK signaling pathway","4hA","KEGG","KEGG",0.0286304650458976
+"AMPK signaling",TRUE,"Upregulated|KEGG|24hA|hsa04152","AMPK signaling pathway","24hA","KEGG","KEGG",0.00563058586068403
+"AMPK signaling",TRUE,"Upregulated|KEGG|2hR|hsa04152","AMPK signaling pathway","2hR","KEGG","KEGG",0.0259844689076518
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|4hA|hsa04931","Insulin resistance","4hA","KEGG","KEGG",9.21873113364725e-06
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|4hA|hsa04910","Insulin signaling pathway","4hA","KEGG","KEGG",0.011442614444013
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|24hA|hsa04931","Insulin resistance","24hA","KEGG","KEGG",3.15123975470704e-06
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|24hA|hsa04910","Insulin signaling pathway","24hA","KEGG","KEGG",0.0112067060381027
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|2hR|hsa04931","Insulin resistance","2hR","KEGG","KEGG",0.00225502683530547
+"Insulin signaling / resistance",TRUE,"Upregulated|KEGG|2hR|hsa04910","Insulin signaling pathway","2hR","KEGG","KEGG",0.0472499801142053
+"Glucose homeostasis",TRUE,"Upregulated|GO|4hA|GO:0042593","glucose homeostasis","4hA","GO","BP",0.0135493843478457
+"Glucose homeostasis",TRUE,"Upregulated|GO|4hA|GO:0001678","intracellular glucose homeostasis","4hA","GO","BP",0.0315510043245457
+"Glucose homeostasis",TRUE,"Upregulated|GO|24hA|GO:0042593","glucose homeostasis","24hA","GO","BP",0.0144238065997452
+"Glucose homeostasis",TRUE,"Upregulated|GO|2hR|GO:0042593","glucose homeostasis","2hR","GO","BP",0.00336427101268567
+"Glucose homeostasis",TRUE,"Upregulated|GO|2hR|GO:0001678","intracellular glucose homeostasis","2hR","GO","BP",0.0107427368736732
+"Signal transduction",TRUE,"Upregulated|GO|24hA|GO:0060395","SMAD protein signal transduction","24hA","GO","BP",0.0140748547930555
+"Signal transduction",TRUE,"Upregulated|GO|24hA|GO:0051056","regulation of small GTPase mediated signal transduction","24hA","GO","BP",0.0163250804924535
+"Signal transduction",TRUE,"Upregulated|GO|24hA|GO:0007266","Rho protein signal transduction","24hA","GO","BP",0.0228847243061764
+"Signal transduction",TRUE,"Upregulated|GO|24hA|GO:0043491","phosphatidylinositol 3-kinase/protein kinase B signal transduction","24hA","GO","BP",0.032977005664442
+"Signal transduction",TRUE,"Upregulated|GO|2hR|GO:0060395","SMAD protein signal transduction","2hR","GO","BP",0.0408511722481954

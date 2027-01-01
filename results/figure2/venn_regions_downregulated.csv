@@ -1,0 +1,16 @@
+"region","count"
+"SA",3
+"LA",80
+"SA+LA",6
+"SR",114
+"SA+SR",1
+"LA+SR",64
+"SA+LA+SR",14
+"LR",13
+"SA+LR",0
+"LA+LR",1
+"SA+LA+LR",0
+"SR+LR",0
+"SA+SR+LR",0
+"LA+SR+LR",0
+"SA+LA+SR+LR",0
