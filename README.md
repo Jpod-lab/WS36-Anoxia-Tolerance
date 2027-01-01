@@ -242,7 +242,11 @@ from the archived session information where available.
 ## Citation
 
 Please cite the associated manuscript and the archived
-Zenodo release of this repository when a DOI becomes available.
+version 1.0.0 of this reproducibility package:
+
+**Version-specific DOI:** https://doi.org/10.5281/zenodo.25874153
+
+**All-versions DOI:** https://doi.org/10.5281/zenodo.25874152
 
 ## License
 
